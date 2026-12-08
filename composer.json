@@ -9,8 +9,8 @@
     "license": "MIT",
     "require": {
         "php": "^8.4",
-        "laravel/framework": "^12.37.0",
-        "laravel/tinker": "^2.10.1"
+        "laravel/framework": "^13.0",
+        "laravel/tinker": "^3.0"
     },
     "require-dev": {
         "filp/whoops": "^2.14.5",
@@ -18,7 +18,7 @@
         "laravel/dusk": "^8.3.3",
         "mockery/mockery": "^1.6.12",
         "nunomaduro/collision": "^8",
-        "phpunit/phpunit": "^11"
+        "phpunit/phpunit": "^13.0"
     },
     "config": {
         "optimize-autoloader": true,
